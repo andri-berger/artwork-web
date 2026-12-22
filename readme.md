@@ -31,40 +31,40 @@ artwork-web --open
 
 <table>
     <tr>
-        <td width="50%" valign="top"><a href="docs/demos/01-generate-art.png">
-        <img src="docs/demos/01-generate-art.png" alt="Generate art demo"></a></td>
-        <td width="50%" valign="top"><a href="docs/demos/02-seed-locks.png">
-        <img src="docs/demos/02-seed-locks.png" alt="Seed lock demo"></a></td>
+        <td width="50%" valign="top"><a href="docs/01-generate-art.png">
+        <img src="docs/01-generate-art.png" alt="Generate art demo"></a></td>
+        <td width="50%" valign="top"><a href="docs/02-seed-locks.png">
+        <img src="docs/02-seed-locks.png" alt="Seed lock demo"></a></td>
     </tr>
     <tr>
-        <td width="50%" valign="top"><a href="docs/demos/03-rooms.png">
-        <img src="docs/demos/03-rooms.png" alt="Rooms demo"></a></td>
-        <td width="50%" valign="top"><a href="docs/demos/04-three-views.png">
-        <img src="docs/demos/04-three-views.png" alt="Three views demo"></a></td>
+        <td width="50%" valign="top"><a href="docs/03-rooms.png">
+        <img src="docs/03-rooms.png" alt="Rooms demo"></a></td>
+        <td width="50%" valign="top"><a href="docs/04-three-views.png">
+        <img src="docs/04-three-views.png" alt="Three views demo"></a></td>
     </tr>
     <tr>
-        <td width="50%" valign="top"><a href="docs/demos/05-element-randomizer.png">
-        <img src="docs/demos/05-element-randomizer.png" alt="Randomizer demo"></a></td>
-        <td width="50%" valign="top"><a href="docs/demos/06-work-is-kept.png">
-        <img src="docs/demos/06-work-is-kept.png" alt="Work is kept demo"></a></td>
+        <td width="50%" valign="top"><a href="docs/05-element-randomizer.png">
+        <img src="docs/05-element-randomizer.png" alt="Randomizer demo"></a></td>
+        <td width="50%" valign="top"><a href="docs/06-work-is-kept.png">
+        <img src="docs/06-work-is-kept.png" alt="Work is kept demo"></a></td>
     </tr>
 </table>
 <table>
     <tr>
-        <td width="33%" valign="top"><a href="docs/demos/07-creative-fx.png">
-        <img src="docs/demos/07-creative-fx.png" alt="Creative FX demo"></a></td>
-        <td width="33%" valign="top"><a href="docs/demos/08-granular-filter.png">
-        <img src="docs/demos/08-granular-filter.png" alt="Granular filter demo"></a></td>
-        <td width="33%" valign="top"><a href="docs/demos/09-painting-browser.png">
-        <img src="docs/demos/09-painting-browser.png" alt="Painting browser demo"></a></td>
+        <td width="33%" valign="top"><a href="docs/07-creative-fx.png">
+        <img src="docs/07-creative-fx.png" alt="Creative FX demo"></a></td>
+        <td width="33%" valign="top"><a href="docs/08-granular-filter.png">
+        <img src="docs/08-granular-filter.png" alt="Granular filter demo"></a></td>
+        <td width="33%" valign="top"><a href="docs/09-painting-browser.png">
+        <img src="docs/09-painting-browser.png" alt="Painting browser demo"></a></td>
     </tr>
     <tr>
-        <td width="33%" valign="top"><a href="docs/demos/10-own-images.png">
-        <img src="docs/demos/10-own-images.png" alt="Own images demo"></a></td>
-        <td width="33%" valign="top"><a href="docs/demos/11-expert-mode.png">
-        <img src="docs/demos/11-expert-mode.png" alt="Expert Mode demo"></a></td>
-        <td width="33%" valign="top"><a href="docs/demos/12-download.png">
-        <img src="docs/demos/12-download.png" alt="Download demo"></a></td>
+        <td width="33%" valign="top"><a href="docs/10-own-images.png">
+        <img src="docs/10-own-images.png" alt="Own images demo"></a></td>
+        <td width="33%" valign="top"><a href="docs/11-expert-mode.png">
+        <img src="docs/11-expert-mode.png" alt="Expert Mode demo"></a></td>
+        <td width="33%" valign="top"><a href="docs/12-download.png">
+        <img src="docs/12-download.png" alt="Download demo"></a></td>
     </tr>
 </table>
 
